@@ -22,7 +22,7 @@ public class Exercise11 {
 
     public static class CharacterGenerator implements Generator<StoryCharacters>, Iterable<StoryCharacters> {
         private final Class[] types = { GoodGuys.class, BadGuys.class};
-        private static final Random rand = new Random(47);
+        public static final Random rand = new Random(47);
         public CharacterGenerator() {}
 
         private int size = 0;
